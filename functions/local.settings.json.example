@@ -1,0 +1,11 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "COSMOSDB_URL": "",
+    "COSMOSDB_KEY": "",
+    "COSMOSDB_DATABASE": "petcare-db",
+    "COSMOSDB_CONTAINER_ANIMALS": "animals"
+  }
+}

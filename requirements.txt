@@ -1,0 +1,7 @@
+Flask==3.0.3
+gunicorn==21.2.0
+pydantic==2.8.2
+azure-cosmos==4.7.0
+azure-storage-blob==12.19.0
+azure-identity==1.16.0
+python-dotenv==1.0.1

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+antenv/
+.venv/
+venv/
+env/
+
+# Environment / secrets
+.env
+*.env
+functions/local.settings.json
+functions/.python_packages/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db

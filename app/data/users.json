@@ -1,0 +1,18 @@
+[
+  {
+    "id": "11111111-1111-1111-1111-111111111111",
+    "name": "Demo User",
+    "email": "user@example.com",
+    "password_hash": "scrypt:32768:8:1$76d65b142f224f38$0546be823066c8a3d38cf965da5ffc4f4c05f9bf27383fccc122db9522d4977e18f8ff0b28692c3b5479e3bfc240eab84a6e595a052c94ce38aa8f3fda55e1c7",
+    "created_at": "2024-01-15T10:00:00.000000",
+    "role": "user"
+  },
+  {
+    "id": "22222222-2222-2222-2222-222222222222",
+    "name": "Demo Tester",
+    "email": "tester@example.com",
+    "password_hash": "scrypt:32768:8:1$f127db2be626c07b$b2eda2bc5988e4344c33501d44b46be9a37ff4d9edaed6ace998e9ee75ed2a8b7a38a5e5a4b8f3ae9b95c8713ffa1a9f3d87c3fb6e3d307ca4bcaaaefd86ecd2",
+    "created_at": "2024-02-20T14:30:00.000000",
+    "role": "user"
+  }
+]
